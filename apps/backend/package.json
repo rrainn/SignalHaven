@@ -30,7 +30,7 @@
 		"pino-roll": "^4.0.0",
 		"sax": "^1.6.0",
 		"swagger-ui-express": "^5.0.1",
-		"ws": "^8.21.3",
+		"ws": "^8.23.0",
 		"zod": "^4.6.6"
 	},
 	"devDependencies": {
